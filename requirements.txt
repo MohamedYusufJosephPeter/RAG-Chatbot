@@ -1,0 +1,28 @@
+# Main requirements for the RAG ChatBot system
+# Install with: pip install -r requirements.txt
+
+# Core dependencies first
+setuptools>=68.0.0
+wheel>=0.40.0
+
+# Backend FastAPI
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+httpx>=0.25.0
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+pydantic>=2.5.0
+
+# Embedding Service
+sentence-transformers>=2.2.0
+PyPDF2>=3.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Frontend
+streamlit>=1.28.0
+requests>=2.31.0
+
+# Development
+python-dotenv>=1.0.0
